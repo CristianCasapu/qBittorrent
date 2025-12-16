@@ -6127,7 +6127,7 @@ Cerința minimă: %2.</translation>
     <message>
         <location filename="../gui/optionsdialog.ui" line="875"/>
         <source>Show free disk space in status bar</source>
-        <translation type="unfinished"></translation>
+        <translation>Afișează spațiul liber pe disc în bara de stare</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="974"/>
@@ -6152,7 +6152,7 @@ Cerința minimă: %2.</translation>
     <message>
         <location filename="../gui/optionsdialog.ui" line="1018"/>
         <source>The torrent will be added to the top of the download queue</source>
-        <translation type="unfinished"></translation>
+        <translation>Torentul va fi adăugat în vârful cozii de descărcare</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="1021"/>
@@ -6168,7 +6168,7 @@ Cerința minimă: %2.</translation>
     <message>
         <location filename="../gui/optionsdialog.ui" line="1185"/>
         <source>Keep unselected files in &quot;.unwanted&quot; folder</source>
-        <translation type="unfinished"></translation>
+        <translation>Păstrează fișierele neselectate în folderul „.unwanted"</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="1488"/>
@@ -6193,17 +6193,17 @@ Cerința minimă: %2.</translation>
     <message>
         <location filename="../gui/optionsdialog.ui" line="1679"/>
         <source>Send test email</source>
-        <translation type="unfinished"></translation>
+        <translation>Trimite email de test</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="1695"/>
         <source>Run on torrent added:</source>
-        <translation type="unfinished"></translation>
+        <translation>Rulează la adăugarea torentului:</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="1713"/>
         <source>Run on torrent finished:</source>
-        <translation type="unfinished"></translation>
+        <translation>Rulează la finalizarea torentului:</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="1785"/>
@@ -6218,7 +6218,7 @@ Cerința minimă: %2.</translation>
     <message>
         <location filename="../gui/optionsdialog.ui" line="1994"/>
         <source>I2P (experimental)</source>
-        <translation type="unfinished"></translation>
+        <translation>I2P (experimental)</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="2056"/>
@@ -6432,12 +6432,12 @@ Dezactivați criptarea: conectați-vă numai la parteneri fără criptarea proto
     <message>
         <location filename="../gui/optionsdialog.ui" line="3322"/>
         <source>Also store search results</source>
-        <translation type="unfinished"></translation>
+        <translation>Stochează și rezultatele căutării</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="3334"/>
         <source>History length</source>
-        <translation type="unfinished"></translation>
+        <translation>Lungimea istoricului</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="3507"/>
@@ -6491,29 +6491,29 @@ Specificați o adresă IPv4 sau IPv6. Puteți folosii „0.0.0.0” pentru orice
     <message>
         <location filename="../gui/optionsdialog.ui" line="3742"/>
         <source>User</source>
-        <translation type="unfinished"></translation>
+        <translation>Utilizator</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="3778"/>
         <source>API Key</source>
-        <translation type="unfinished"></translation>
+        <translation>Cheie API</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="3799"/>
         <source>Generate a key</source>
-        <translation type="unfinished"></translation>
+        <translation>Generează o cheie</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="3821"/>
         <source>Copy API key</source>
-        <translation type="unfinished"></translation>
+        <translation>Copiază cheia API</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="3850"/>
         <location filename="../gui/optionsdialog.cpp" line="1492"/>
         <location filename="../gui/optionsdialog.cpp" line="1545"/>
         <source>Generate API key</source>
-        <translation type="unfinished"></translation>
+        <translation>Generează cheie API</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="3879"/>
@@ -6558,7 +6558,11 @@ In order to defend against DNS rebinding attack,
 you should put in domain names used by WebUI server.
 
 Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</source>
-        <translation type="unfinished"></translation>
+        <translation>Listă albă pentru filtrarea valorilor antetului HTTP Host.
+Pentru a vă apăra împotriva atacurilor DNS rebinding,
+ar trebui să introduceți numele de domeniu folosite de serverul WebUI.
+
+Folosiți „;" pentru a separa mai multe intrări. Se poate folosi caracterul wildcard „*".</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="3682"/>
@@ -6588,7 +6592,7 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</so
     <message>
         <location filename="../gui/optionsdialog.ui" line="4174"/>
         <source>Specify reverse proxy IPs (or subnets, e.g. 0.0.0.0/24) in order to use forwarded client address (X-Forwarded-For header). Use &apos;;&apos; to split multiple entries.</source>
-        <translation type="unfinished"></translation>
+        <translation>Specificați adresele IP ale proxy-ului invers (sau subrețele, de ex. 0.0.0.0/24) pentru a utiliza adresa clientului redirecționat (antetul X-Forwarded-For). Folosiți „;" pentru a separa mai multe intrări.</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="4199"/>
@@ -6639,7 +6643,7 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</so
         <location filename="../gui/optionsdialog.ui" line="313"/>
         <source>Make progress bars follow text colors</source>
         <extracomment>Progress bar color is based on text color.</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Fă barele de progres să urmeze culorile textului</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="335"/>
@@ -6671,7 +6675,7 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</so
     <message>
         <location filename="../gui/optionsdialog.ui" line="474"/>
         <source>Drag content from qBittorrent</source>
-        <translation type="unfinished"></translation>
+        <translation>Trageți conținut din qBittorrent</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="595"/>
@@ -6712,7 +6716,7 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</so
     <message>
         <location filename="../gui/optionsdialog.ui" line="738"/>
         <source>&amp;Log Files</source>
-        <translation type="unfinished"></translation>
+        <translation>Fișiere &amp;jurnal</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="758"/>
@@ -6991,12 +6995,13 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</so
         <location filename="../gui/optionsdialog.ui" line="1222"/>
         <source>Automatic: Various torrent properties (e.g. save path) will be decided by the associated category
 Manual: Various torrent properties (e.g. save path) must be assigned manually</source>
-        <translation type="unfinished"></translation>
+        <translation>Automat: Diverse proprietăți ale torentului (de ex. calea de salvare) vor fi determinate de categoria asociată
+Manual: Diverse proprietăți ale torentului (de ex. calea de salvare) trebuie atribuite manual</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="1293"/>
         <source>When Default Save/Incomplete Path changed:</source>
-        <translation type="unfinished"></translation>
+        <translation>Când calea implicită de salvare/incompletă s-a schimbat:</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="1334"/>
@@ -7006,27 +7011,27 @@ Manual: Various torrent properties (e.g. save path) must be assigned manually</s
     <message>
         <location filename="../gui/optionsdialog.ui" line="1387"/>
         <source>Use Category paths in Manual Mode</source>
-        <translation type="unfinished"></translation>
+        <translation>Folosește căile categoriei în modul manual</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="1384"/>
         <source>Resolve relative Save Path against appropriate Category path instead of Default one</source>
-        <translation type="unfinished"></translation>
+        <translation>Rezolvă calea relativă de salvare în raport cu calea de categorie corespunzătoare în loc de cea implicită</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="251"/>
         <source>Use icons from system theme</source>
-        <translation type="unfinished"></translation>
+        <translation>Folosește pictograme din tema sistemului</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="509"/>
         <source>Window state on start up:</source>
-        <translation type="unfinished"></translation>
+        <translation>Starea ferestrei la pornire:</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="516"/>
         <source>qBittorrent window state on start up</source>
-        <translation type="unfinished"></translation>
+        <translation>Starea ferestrei qBittorrent la pornire</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="1040"/>
@@ -7085,7 +7090,19 @@ Examples
 readme.txt: filter exact file name.
 ?.txt: filter &apos;a.txt&apos;, &apos;b.txt&apos; but not &apos;aa.txt&apos;.
 readme[0-9].txt: filter &apos;readme1.txt&apos;, &apos;readme2.txt&apos; but not &apos;readme10.txt&apos;.</source>
-        <translation type="unfinished"></translation>
+        <translation>Lista neagră a numelor de fișiere filtrate împiedică descărcarea acestora din torent(e).
+Fișierele care corespund oricăruia dintre filtrele din această listă vor avea prioritatea setată automat la „Nu descărca".
+
+Folosiți linii noi pentru a separa mai multe intrări. Puteți utiliza caractere wildcard așa cum este descris mai jos.
+*: corespunde cu zero sau mai multe caractere.
+?: corespunde cu orice caracter unic.
+[...]: seturile de caractere pot fi reprezentate între paranteze pătrate.
+
+Exemple
+*.exe: filtrează extensia de fișier „.exe".
+readme.txt: filtrează numele exact al fișierului.
+?.txt: filtrează „a.txt", „b.txt" dar nu „aa.txt".
+readme[0-9].txt: filtrează „readme1.txt", „readme2.txt" dar nu „readme10.txt".</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="1602"/>
@@ -7370,7 +7387,7 @@ readme[0-9].txt: filter &apos;readme1.txt&apos;, &apos;readme2.txt&apos; but not
     <message>
         <location filename="../gui/optionsdialog.ui" line="2053"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;If &quot;mixed mode&quot; is enabled I2P torrents are allowed to also get peers from other sources than the tracker, and connect to regular IPs, not providing any anonymization. This may be useful if the user is not interested in the anonymization of I2P, but still wants to be able to connect to I2P peers.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Dacă „modul mixt" este activat, torentele I2P pot obține parteneri și din alte surse decât urmăritorul și se pot conecta la adrese IP obișnuite, fără a oferi anonimizare. Acest lucru poate fi util dacă utilizatorul nu este interesat de anonimizarea I2P, dar dorește totuși să se poată conecta la partenerii I2P.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="2636"/>
@@ -7515,7 +7532,7 @@ readme[0-9].txt: filter &apos;readme1.txt&apos;, &apos;readme2.txt&apos; but not
     <message>
         <location filename="../gui/optionsdialog.ui" line="4051"/>
         <source>&lt;a href=&quot;https://github.com/qbittorrent/qBittorrent/wiki/List-of-known-alternate-WebUIs&quot;&gt;List of alternative WebUI&lt;/a&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;a href=&quot;https://github.com/qbittorrent/qBittorrent/wiki/List-of-known-alternate-WebUIs&quot;&gt;Lista interfețelor WebUI alternative&lt;/a&gt;</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="4067"/>
@@ -7535,7 +7552,7 @@ readme[0-9].txt: filter &apos;readme1.txt&apos;, &apos;readme2.txt&apos; but not
     <message>
         <location filename="../gui/optionsdialog.ui" line="4087"/>
         <source>Enable cookie Secure flag (requires HTTPS or localhost connection)</source>
-        <translation type="unfinished"></translation>
+        <translation>Activează indicatorul Secure pentru cookie-uri (necesită conexiune HTTPS sau localhost)</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="4094"/>
@@ -7550,7 +7567,7 @@ readme[0-9].txt: filter &apos;readme1.txt&apos;, &apos;readme2.txt&apos; but not
     <message>
         <location filename="../gui/optionsdialog.ui" line="4146"/>
         <source>Header: value pairs, one per line</source>
-        <translation type="unfinished"></translation>
+        <translation>Perechi antet: valoare, câte una pe linie</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="4156"/>
@@ -7565,7 +7582,7 @@ readme[0-9].txt: filter &apos;readme1.txt&apos;, &apos;readme2.txt&apos; but not
     <message>
         <location filename="../gui/optionsdialog.ui" line="4183"/>
         <source>&lt;a href=https://github.com/qbittorrent/qBittorrent/wiki#reverse-proxy-setup-for-webui-access&gt;Reverse proxy setup examples&lt;/a&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;a href=https://github.com/qbittorrent/qBittorrent/wiki#reverse-proxy-setup-for-webui-access&gt;Exemple de configurare proxy invers&lt;/a&gt;</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="4211"/>
@@ -7596,7 +7613,7 @@ readme[0-9].txt: filter &apos;readme1.txt&apos;, &apos;readme2.txt&apos; but not
     <message>
         <location filename="../gui/optionsdialog.cpp" line="265"/>
         <source>Select qBittorrent UI Theme file</source>
-        <translation type="unfinished"></translation>
+        <translation>Selectați fișierul temă UI qBittorrent</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.cpp" line="1341"/>
@@ -7621,7 +7638,7 @@ readme[0-9].txt: filter &apos;readme1.txt&apos;, &apos;readme2.txt&apos; but not
     <message>
         <location filename="../gui/optionsdialog.cpp" line="331"/>
         <source>Disabled due to failed to detect system tray presence</source>
-        <translation type="unfinished"></translation>
+        <translation>Dezactivat din cauza imposibilității de a detecta prezența tăvii de sistem</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.cpp" line="584"/>
@@ -7686,7 +7703,7 @@ readme[0-9].txt: filter &apos;readme1.txt&apos;, &apos;readme2.txt&apos; but not
     <message>
         <location filename="../gui/optionsdialog.cpp" line="705"/>
         <source>%M: Comment</source>
-        <translation type="unfinished"></translation>
+        <translation>%M: Comentariu</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.cpp" line="706"/>
@@ -7701,7 +7718,7 @@ readme[0-9].txt: filter &apos;readme1.txt&apos;, &apos;readme2.txt&apos; but not
     <message>
         <location filename="../gui/optionsdialog.cpp" line="771"/>
         <source>Attempted to send email. Check your inbox to confirm success</source>
-        <translation type="unfinished"></translation>
+        <translation>S-a încercat trimiterea emailului. Verificați căsuța de intrare pentru a confirma succesul</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.cpp" line="921"/>
@@ -7711,7 +7728,7 @@ readme[0-9].txt: filter &apos;readme1.txt&apos;, &apos;readme2.txt&apos; but not
     <message>
         <location filename="../gui/optionsdialog.cpp" line="1120"/>
         <source>A torrent will be considered slow if its download and upload rates stay below these values for &quot;Torrent inactivity timer&quot; seconds</source>
-        <translation type="unfinished"></translation>
+        <translation>Un torent va fi considerat lent dacă vitezele sale de descărcare și încărcare rămân sub aceste valori pentru „Temporizator de inactivitate a torentului" secunde</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.cpp" line="1335"/>
@@ -7736,63 +7753,63 @@ readme[0-9].txt: filter &apos;readme1.txt&apos;, &apos;readme2.txt&apos; but not
     <message>
         <location filename="../gui/optionsdialog.cpp" line="1344"/>
         <source>WebUI configuration failed. Reason: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Configurarea WebUI a eșuat. Motiv: %1</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.cpp" line="1493"/>
         <location filename="../gui/optionsdialog.cpp" line="1537"/>
         <source>Rotate API key</source>
-        <translation type="unfinished"></translation>
+        <translation>Rotește cheia API</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.cpp" line="1495"/>
         <source>Generate an API key? This key can be used to interact with qBittorrent&apos;s API.</source>
-        <translation type="unfinished"></translation>
+        <translation>Generați o cheie API? Această cheie poate fi folosită pentru a interacționa cu API-ul qBittorrent.</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.cpp" line="1496"/>
         <source>Rotate this API key? The current key will immediately stop working and a new key will be generated.</source>
-        <translation type="unfinished"></translation>
+        <translation>Rotiți această cheie API? Cheia actuală va înceta să funcționeze imediat și va fi generată o cheie nouă.</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.cpp" line="1515"/>
         <source>Delete this API key? The current key will immediately stop working.</source>
-        <translation type="unfinished"></translation>
+        <translation>Ștergeți această cheie API? Cheia actuală va înceta să funcționeze imediat.</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.cpp" line="1847"/>
         <source>%1 is recommended for best compatibility with Windows dark mode</source>
         <comment>Fusion is recommended for best compatibility with Windows dark mode</comment>
-        <translation type="unfinished"></translation>
+        <translation>%1 este recomandat pentru cea mai bună compatibilitate cu modul întunecat Windows</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.cpp" line="1849"/>
         <source>System</source>
         <comment>System default Qt style</comment>
-        <translation type="unfinished"></translation>
+        <translation>Sistem</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.cpp" line="1850"/>
         <source>Let Qt decide the style for this system</source>
-        <translation type="unfinished"></translation>
+        <translation>Lasă Qt să decidă stilul pentru acest sistem</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.cpp" line="1875"/>
         <source>Dark</source>
         <comment>Dark color scheme</comment>
-        <translation type="unfinished"></translation>
+        <translation>Întunecat</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.cpp" line="1876"/>
         <source>Light</source>
         <comment>Light color scheme</comment>
-        <translation type="unfinished"></translation>
+        <translation>Luminos</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.cpp" line="1877"/>
         <source>System</source>
         <comment>System color scheme</comment>
-        <translation type="unfinished"></translation>
+        <translation>Sistem</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.cpp" line="2000"/>
@@ -7807,12 +7824,12 @@ readme[0-9].txt: filter &apos;readme1.txt&apos;, &apos;readme2.txt&apos; but not
     <message>
         <location filename="../gui/optionsdialog.cpp" line="2121"/>
         <source>The WebUI username must be at least 3 characters long.</source>
-        <translation type="unfinished"></translation>
+        <translation>Numele de utilizator WebUI trebuie să aibă cel puțin 3 caractere.</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.cpp" line="2128"/>
         <source>The WebUI password must be at least 6 characters long.</source>
-        <translation type="unfinished"></translation>
+        <translation>Parola WebUI trebuie să aibă cel puțin 6 caractere.</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.cpp" line="2138"/>
@@ -7828,12 +7845,12 @@ readme[0-9].txt: filter &apos;readme1.txt&apos;, &apos;readme2.txt&apos; but not
     <message>
         <location filename="../gui/optionsdialog.cpp" line="614"/>
         <source>When these options are enabled, qBittorrent will &lt;strong&gt;delete&lt;/strong&gt; .torrent files after they were successfully (the first option) or not (the second option) added to its download queue. This will be applied &lt;strong&gt;not only&lt;/strong&gt; to the files opened via &amp;ldquo;Add torrent&amp;rdquo; menu action but to those opened via &lt;strong&gt;file type association&lt;/strong&gt; as well</source>
-        <translation type="unfinished"></translation>
+        <translation>Când aceste opțiuni sunt activate, qBittorrent va &lt;strong&gt;șterge&lt;/strong&gt; fișierele .torrent după ce au fost adăugate cu succes (prima opțiune) sau nu (a doua opțiune) în coada de descărcare. Aceasta se va aplica &lt;strong&gt;nu numai&lt;/strong&gt; fișierelor deschise prin acțiunea din meniu &amp;ldquo;Adaugă torent&amp;rdquo; ci și celor deschise prin &lt;strong&gt;asocierea tipului de fișier&lt;/strong&gt;</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.cpp" line="266"/>
         <source>qBittorrent UI Theme file (*.qbtheme config.json)</source>
-        <translation type="unfinished"></translation>
+        <translation>Fișier temă UI qBittorrent (*.qbtheme config.json)</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.cpp" line="695"/>
@@ -7880,7 +7897,7 @@ readme[0-9].txt: filter &apos;readme1.txt&apos;, &apos;readme2.txt&apos; but not
     <message>
         <location filename="../gui/optionsdialog.cpp" line="2138"/>
         <source>The alternative WebUI files location cannot be blank.</source>
-        <translation type="unfinished"></translation>
+        <translation>Locația fișierelor WebUI alternative nu poate fi goală.</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.cpp" line="2175"/>
@@ -7935,42 +7952,42 @@ readme[0-9].txt: filter &apos;readme1.txt&apos;, &apos;readme2.txt&apos; but not
     <message>
         <location filename="../base/bittorrent/peerinfo.cpp" line="303"/>
         <source>Interested (local) and choked (peer)</source>
-        <translation type="unfinished"></translation>
+        <translation>Interesat (local) și blocat (partener)</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/peerinfo.cpp" line="308"/>
         <source>Interested (local) and unchoked (peer)</source>
-        <translation type="unfinished"></translation>
+        <translation>Interesat (local) și deblocat (partener)</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/peerinfo.cpp" line="317"/>
         <source>Interested (peer) and choked (local)</source>
-        <translation type="unfinished"></translation>
+        <translation>Interesat (partener) și blocat (local)</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/peerinfo.cpp" line="322"/>
         <source>Interested (peer) and unchoked (local)</source>
-        <translation type="unfinished"></translation>
+        <translation>Interesat (partener) și deblocat (local)</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/peerinfo.cpp" line="328"/>
         <source>Not interested (local) and unchoked (peer)</source>
-        <translation type="unfinished"></translation>
+        <translation>Neinteresat (local) și deblocat (partener)</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/peerinfo.cpp" line="332"/>
         <source>Not interested (peer) and unchoked (local)</source>
-        <translation type="unfinished"></translation>
+        <translation>Neinteresat (partener) și deblocat (local)</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/peerinfo.cpp" line="336"/>
         <source>Optimistic unchoke</source>
-        <translation type="unfinished"></translation>
+        <translation>Deblocare optimistă</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/peerinfo.cpp" line="340"/>
         <source>Peer snubbed</source>
-        <translation type="unfinished"></translation>
+        <translation>Partener ignorat</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/peerinfo.cpp" line="344"/>
@@ -8005,7 +8022,7 @@ readme[0-9].txt: filter &apos;readme1.txt&apos;, &apos;readme2.txt&apos; but not
     <message>
         <location filename="../base/bittorrent/peerinfo.cpp" line="372"/>
         <source>Peer is using NAT hole punching</source>
-        <translation type="unfinished"></translation>
+        <translation>Partenerul folosește NAT hole punching</translation>
     </message>
 </context>
 <context>
@@ -8018,7 +8035,7 @@ readme[0-9].txt: filter &apos;readme1.txt&apos;, &apos;readme2.txt&apos; but not
     <message>
         <location filename="../gui/properties/peerlistwidget.cpp" line="115"/>
         <source>IP/Address</source>
-        <translation type="unfinished"></translation>
+        <translation>IP/Adresă</translation>
     </message>
     <message>
         <location filename="../gui/properties/peerlistwidget.cpp" line="116"/>
@@ -8045,7 +8062,7 @@ readme[0-9].txt: filter &apos;readme1.txt&apos;, &apos;readme2.txt&apos; but not
         <location filename="../gui/properties/peerlistwidget.cpp" line="120"/>
         <source>Peer ID Client</source>
         <comment>i.e.: Client resolved from Peer ID</comment>
-        <translation type="unfinished"></translation>
+        <translation>Client ID partener</translation>
     </message>
     <message>
         <location filename="../gui/properties/peerlistwidget.cpp" line="121"/>
@@ -8292,7 +8309,7 @@ readme[0-9].txt: filter &apos;readme1.txt&apos;, &apos;readme2.txt&apos; but not
     <message>
         <location filename="../gui/search/pluginselectdialog.ui" line="95"/>
         <source>You can get new search engine plugins here: &lt;a href=&quot;https://plugins.qbittorrent.org&quot;&gt;https://plugins.qbittorrent.org&lt;/a&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>Puteți obține noi module de motor de căutare de aici: &lt;a href=&quot;https://plugins.qbittorrent.org&quot;&gt;https://plugins.qbittorrent.org&lt;/a&gt;</translation>
     </message>
     <message>
         <location filename="../gui/search/pluginselectdialog.ui" line="107"/>
@@ -8480,7 +8497,7 @@ Totuși, acele module au fost dezactivate.</translation>
     <message>
         <location filename="../gui/previewselectdialog.cpp" line="146"/>
         <source>Sorry, we can&apos;t preview this file: &quot;%1&quot;.</source>
-        <translation type="unfinished"></translation>
+        <translation>Ne pare rău, nu putem previzualiza acest fișier: „%1".</translation>
     </message>
     <message>
         <location filename="../gui/previewselectdialog.cpp" line="162"/>
@@ -8518,12 +8535,12 @@ Totuși, acele module au fost dezactivate.</translation>
     <message>
         <location filename="../gui/fspathedit_p.cpp" line="311"/>
         <source>Don&apos;t have read permission to path</source>
-        <translation type="unfinished"></translation>
+        <translation>Nu aveți permisiune de citire pentru cale</translation>
     </message>
     <message>
         <location filename="../gui/fspathedit_p.cpp" line="313"/>
         <source>Don&apos;t have write permission to path</source>
-        <translation type="unfinished"></translation>
+        <translation>Nu aveți permisiune de scriere pentru cale</translation>
     </message>
 </context>
 <context>
@@ -8532,7 +8549,7 @@ Totuși, acele module au fost dezactivate.</translation>
         <location filename="../gui/programupdater.cpp" line="127"/>
         <location filename="../gui/programupdater.cpp" line="199"/>
         <source>Failed to download the program update info. URL: &quot;%1&quot;. Error: &quot;%2&quot;</source>
-        <translation type="unfinished"></translation>
+        <translation>Nu s-au putut descărca informațiile de actualizare ale programului. URL: „%1". Eroare: „%2"</translation>
     </message>
 </context>
 <context>
@@ -8695,12 +8712,12 @@ Totuși, acele module au fost dezactivate.</translation>
         <location filename="../gui/properties/propertieswidget.ui" line="610"/>
         <location filename="../gui/properties/propertieswidget.ui" line="629"/>
         <source>Ratio / Time Active (in months), indicates how popular the torrent is</source>
-        <translation type="unfinished"></translation>
+        <translation>Raport / Timp activ (în luni), indică cât de popular este torentul</translation>
     </message>
     <message>
         <location filename="../gui/properties/propertieswidget.ui" line="613"/>
         <source>Popularity:</source>
-        <translation type="unfinished"></translation>
+        <translation>Popularitate:</translation>
     </message>
     <message>
         <location filename="../gui/properties/propertieswidget.ui" line="660"/>
@@ -8735,7 +8752,7 @@ Totuși, acele module au fost dezactivate.</translation>
     <message>
         <location filename="../gui/properties/propertieswidget.ui" line="834"/>
         <source>Private:</source>
-        <translation type="unfinished"></translation>
+        <translation>Privat:</translation>
     </message>
     <message>
         <location filename="../gui/properties/propertieswidget.ui" line="930"/>
@@ -8806,18 +8823,18 @@ Totuși, acele module au fost dezactivate.</translation>
         <location filename="../gui/properties/propertieswidget.cpp" line="620"/>
         <source>Add web seed</source>
         <comment>Add HTTP source</comment>
-        <translation type="unfinished"></translation>
+        <translation>Adaugă sursă web</translation>
     </message>
     <message>
         <location filename="../gui/properties/propertieswidget.cpp" line="621"/>
         <source>Add web seed:</source>
-        <translation type="unfinished"></translation>
+        <translation>Adaugă sursă web:</translation>
     </message>
     <message>
         <location filename="../gui/properties/propertieswidget.cpp" line="627"/>
         <location filename="../gui/properties/propertieswidget.cpp" line="680"/>
         <source>This web seed is already in the list.</source>
-        <translation type="unfinished"></translation>
+        <translation>Această sursă web este deja în listă.</translation>
     </message>
     <message>
         <location filename="../gui/properties/propertieswidget.cpp" line="82"/>
@@ -8827,22 +8844,22 @@ Totuși, acele module au fost dezactivate.</translation>
     <message>
         <location filename="../gui/properties/propertieswidget.cpp" line="558"/>
         <source>Add web seed...</source>
-        <translation type="unfinished"></translation>
+        <translation>Adaugă sursă web...</translation>
     </message>
     <message>
         <location filename="../gui/properties/propertieswidget.cpp" line="562"/>
         <source>Remove web seed</source>
-        <translation type="unfinished"></translation>
+        <translation>Elimină sursă web</translation>
     </message>
     <message>
         <location filename="../gui/properties/propertieswidget.cpp" line="565"/>
         <source>Copy web seed URL</source>
-        <translation type="unfinished"></translation>
+        <translation>Copiază URL-ul sursei web</translation>
     </message>
     <message>
         <location filename="../gui/properties/propertieswidget.cpp" line="567"/>
         <source>Edit web seed URL...</source>
-        <translation type="unfinished"></translation>
+        <translation>Editează URL-ul sursei web...</translation>
     </message>
     <message>
         <location filename="../gui/properties/propertieswidget.cpp" line="607"/>
@@ -8876,7 +8893,7 @@ Totuși, acele module au fost dezactivate.</translation>
     <message>
         <location filename="../base/rss/rss_autodownloader.cpp" line="123"/>
         <source>Couldn&apos;t save RSS AutoDownloader data in %1. Error: %2</source>
-        <translation type="unfinished"></translation>
+        <translation>Nu s-au putut salva datele RSS AutoDownloader în %1. Eroare: %2</translation>
     </message>
     <message>
         <location filename="../base/rss/rss_autodownloader.cpp" line="307"/>
@@ -8886,17 +8903,17 @@ Totuși, acele module au fost dezactivate.</translation>
     <message>
         <location filename="../base/rss/rss_autodownloader.cpp" line="490"/>
         <source>RSS article &apos;%1&apos; is accepted by rule &apos;%2&apos;. Trying to add torrent...</source>
-        <translation type="unfinished"></translation>
+        <translation>Articolul RSS „%1" este acceptat de regula „%2". Se încearcă adăugarea torentului...</translation>
     </message>
     <message>
         <location filename="../base/rss/rss_autodownloader.cpp" line="526"/>
         <source>Failed to read RSS AutoDownloader rules. %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Nu s-au putut citi regulile RSS AutoDownloader. %1</translation>
     </message>
     <message>
         <location filename="../base/rss/rss_autodownloader.cpp" line="544"/>
         <source>Couldn&apos;t load RSS AutoDownloader rules. Reason: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Nu s-au putut încărca regulile RSS AutoDownloader. Motiv: %1</translation>
     </message>
 </context>
 <context>
@@ -8904,22 +8921,22 @@ Totuși, acele module au fost dezactivate.</translation>
     <message>
         <location filename="../base/rss/rss_feed.cpp" line="247"/>
         <source>Failed to download RSS feed at &apos;%1&apos;. Reason: %2</source>
-        <translation type="unfinished"></translation>
+        <translation>Nu s-a putut descărca fluxul RSS de la „%1". Motiv: %2</translation>
     </message>
     <message>
         <location filename="../base/rss/rss_feed.cpp" line="283"/>
         <source>RSS feed at &apos;%1&apos; updated. Added %2 new articles.</source>
-        <translation type="unfinished"></translation>
+        <translation>Fluxul RSS de la „%1" a fost actualizat. Au fost adăugate %2 articole noi.</translation>
     </message>
     <message>
         <location filename="../base/rss/rss_feed.cpp" line="280"/>
         <source>Failed to parse RSS feed at &apos;%1&apos;. Reason: %2</source>
-        <translation type="unfinished"></translation>
+        <translation>Nu s-a putut analiza fluxul RSS de la „%1". Motiv: %2</translation>
     </message>
     <message>
         <location filename="../base/rss/rss_feed.cpp" line="234"/>
         <source>RSS feed at &apos;%1&apos; is successfully downloaded. Starting to parse it.</source>
-        <translation type="unfinished"></translation>
+        <translation>Fluxul RSS de la „%1" a fost descărcat cu succes. Se începe analiza.</translation>
     </message>
 </context>
 <context>
@@ -8927,27 +8944,27 @@ Totuși, acele module au fost dezactivate.</translation>
     <message>
         <location filename="../base/rss/feed_serializer.cpp" line="57"/>
         <source>Failed to read RSS session data. %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Nu s-au putut citi datele sesiunii RSS. %1</translation>
     </message>
     <message>
         <location filename="../base/rss/feed_serializer.cpp" line="79"/>
         <source>Failed to save RSS feed in &apos;%1&apos;, Reason: %2</source>
-        <translation type="unfinished"></translation>
+        <translation>Nu s-a putut salva fluxul RSS în „%1". Motiv: %2</translation>
     </message>
     <message>
         <location filename="../base/rss/feed_serializer.cpp" line="90"/>
         <source>Couldn&apos;t parse RSS Session data. Error: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Nu s-au putut analiza datele sesiunii RSS. Eroare: %1</translation>
     </message>
     <message>
         <location filename="../base/rss/feed_serializer.cpp" line="97"/>
         <source>Couldn&apos;t load RSS Session data. Invalid data format.</source>
-        <translation type="unfinished"></translation>
+        <translation>Nu s-au putut încărca datele sesiunii RSS. Format de date nevalid.</translation>
     </message>
     <message>
         <location filename="../base/rss/feed_serializer.cpp" line="109"/>
         <source>Couldn&apos;t load RSS article &apos;%1#%2&apos;. Invalid data format.</source>
-        <translation type="unfinished"></translation>
+        <translation>Nu s-a putut încărca articolul RSS „%1#%2". Format de date nevalid.</translation>
     </message>
 </context>
 <context>
@@ -8968,12 +8985,12 @@ Totuși, acele module au fost dezactivate.</translation>
     <message>
         <location filename="../base/rss/rss_session.cpp" line="79"/>
         <source>Couldn&apos;t save RSS session configuration. File: &quot;%1&quot;. Error: &quot;%2&quot;</source>
-        <translation type="unfinished"></translation>
+        <translation>Nu s-a putut salva configurația sesiunii RSS. Fișier: „%1". Eroare: „%2"</translation>
     </message>
     <message>
         <location filename="../base/rss/rss_session.cpp" line="88"/>
         <source>Couldn&apos;t save RSS session data. File: &quot;%1&quot;. Error: &quot;%2&quot;</source>
-        <translation type="unfinished"></translation>
+        <translation>Nu s-au putut salva datele sesiunii RSS. Fișier: „%1". Eroare: „%2"</translation>
     </message>
     <message>
         <location filename="../base/rss/rss_session.cpp" line="156"/>
@@ -8984,7 +9001,7 @@ Totuși, acele module au fost dezactivate.</translation>
     <message>
         <location filename="../base/rss/rss_session.cpp" line="176"/>
         <source>Feed doesn&apos;t exist: %1.</source>
-        <translation type="unfinished"></translation>
+        <translation>Fluxul nu există: %1.</translation>
     </message>
     <message>
         <location filename="../base/rss/rss_session.cpp" line="203"/>
@@ -9000,7 +9017,7 @@ Totuși, acele module au fost dezactivate.</translation>
     <message>
         <location filename="../base/rss/rss_session.cpp" line="223"/>
         <source>Can&apos;t move a folder into itself or its subfolders.</source>
-        <translation type="unfinished"></translation>
+        <translation>Nu se poate muta un dosar în sine sau în subdosarele sale.</translation>
     </message>
     <message>
         <location filename="../base/rss/rss_session.cpp" line="246"/>
@@ -9010,52 +9027,52 @@ Totuși, acele module au fost dezactivate.</translation>
     <message>
         <location filename="../base/rss/rss_session.cpp" line="287"/>
         <source>Failed to read RSS session data. %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Nu s-au putut citi datele sesiunii RSS. %1</translation>
     </message>
     <message>
         <location filename="../base/rss/rss_session.cpp" line="295"/>
         <source>Failed to parse RSS session data. File: &quot;%1&quot;. Error: &quot;%2&quot;</source>
-        <translation type="unfinished"></translation>
+        <translation>Nu s-au putut analiza datele sesiunii RSS. Fișier: „%1". Eroare: „%2"</translation>
     </message>
     <message>
         <location filename="../base/rss/rss_session.cpp" line="302"/>
         <source>Failed to load RSS session data. File: &quot;%1&quot;. Error: &quot;Invalid data format.&quot;</source>
-        <translation type="unfinished"></translation>
+        <translation>Nu s-au putut încărca datele sesiunii RSS. Fișier: „%1". Eroare: „Format de date nevalid."</translation>
     </message>
     <message>
         <location filename="../base/rss/rss_session.cpp" line="333"/>
         <source>Couldn&apos;t load RSS feed. Feed: &quot;%1&quot;. Reason: URL is required.</source>
-        <translation type="unfinished"></translation>
+        <translation>Nu s-a putut încărca fluxul RSS. Flux: „%1". Motiv: URL-ul este obligatoriu.</translation>
     </message>
     <message>
         <location filename="../base/rss/rss_session.cpp" line="344"/>
         <source>Couldn&apos;t load RSS feed. Feed: &quot;%1&quot;. Reason: UID is invalid.</source>
-        <translation type="unfinished"></translation>
+        <translation>Nu s-a putut încărca fluxul RSS. Flux: „%1". Motiv: UID-ul este nevalid.</translation>
     </message>
     <message>
         <location filename="../base/rss/rss_session.cpp" line="351"/>
         <source>Duplicate RSS feed found. UID: &quot;%1&quot;. Error: Configuration seems to be corrupted.</source>
-        <translation type="unfinished"></translation>
+        <translation>S-a găsit un flux RSS duplicat. UID: „%1". Eroare: Configurația pare să fie coruptă.</translation>
     </message>
     <message>
         <location filename="../base/rss/rss_session.cpp" line="375"/>
         <source>Couldn&apos;t load RSS item. Item: &quot;%1&quot;. Invalid data format.</source>
-        <translation type="unfinished"></translation>
+        <translation>Nu s-a putut încărca elementul RSS. Element: „%1". Format de date nevalid.</translation>
     </message>
     <message>
         <location filename="../base/rss/rss_session.cpp" line="389"/>
         <source>Corrupted RSS list, not loading it.</source>
-        <translation type="unfinished"></translation>
+        <translation>Lista RSS este coruptă, nu se încarcă.</translation>
     </message>
     <message>
         <location filename="../base/rss/rss_session.cpp" line="410"/>
         <source>Failed to add RSS folder item. Reason: &quot;%1&quot;</source>
-        <translation type="unfinished"></translation>
+        <translation>Nu s-a putut adăuga elementul dosar RSS. Motiv: „%1"</translation>
     </message>
     <message>
         <location filename="../base/rss/rss_session.cpp" line="417"/>
         <source>Failed to add RSS feed item. Reason: &quot;%1&quot;</source>
-        <translation type="unfinished"></translation>
+        <translation>Nu s-a putut adăuga elementul flux RSS. Motiv: „%1"</translation>
     </message>
     <message>
         <location filename="../base/rss/rss_session.cpp" line="431"/>
@@ -9078,12 +9095,12 @@ Totuși, acele module au fost dezactivate.</translation>
     <message>
         <location filename="../webui/api/rsscontroller.cpp" line="94"/>
         <source>Invalid &apos;refreshInterval&apos; value</source>
-        <translation type="unfinished"></translation>
+        <translation>Valoare „refreshInterval" nevalidă</translation>
     </message>
     <message>
         <location filename="../webui/api/rsscontroller.cpp" line="99"/>
         <source>Feed doesn&apos;t exist: %1.</source>
-        <translation type="unfinished"></translation>
+        <translation>Fluxul nu există: %1.</translation>
     </message>
 </context>
 <context>
@@ -9091,7 +9108,7 @@ Totuși, acele module au fost dezactivate.</translation>
     <message>
         <location filename="../gui/rss/rssfeeddialog.ui" line="14"/>
         <source>RSS Feed Options</source>
-        <translation type="unfinished"></translation>
+        <translation>Opțiuni flux RSS</translation>
     </message>
     <message>
         <location filename="../gui/rss/rssfeeddialog.ui" line="22"/>
@@ -9214,12 +9231,12 @@ Totuși, acele module au fost dezactivate.</translation>
     <message>
         <location filename="../gui/rss/rsswidget.ui" line="203"/>
         <source>Feed options...</source>
-        <translation type="unfinished"></translation>
+        <translation>Opțiuni flux...</translation>
     </message>
     <message>
         <location filename="../gui/rss/rsswidget.cpp" line="136"/>
         <source>Filter feed items...</source>
-        <translation type="unfinished"></translation>
+        <translation>Filtrează elementele fluxului...</translation>
     </message>
     <message>
         <location filename="../gui/rss/rsswidget.cpp" line="289"/>
@@ -9249,25 +9266,27 @@ Totuși, acele module au fost dezactivate.</translation>
     <message>
         <location filename="../gui/rss/rsswidget.cpp" line="470"/>
         <source>Blocked opening RSS article URL. URL pointing to local file might be malicious behaviour. Article: &quot;%1&quot;. URL: &quot;%2&quot;.</source>
-        <translation type="unfinished"></translation>
+        <translation>S-a blocat deschiderea URL-ului articolului RSS. URL-ul care indică către un fișier local poate fi un comportament rău intenționat. Articol: „%1". URL: „%2".</translation>
     </message>
     <message>
         <location filename="../gui/rss/rsswidget.cpp" line="481"/>
         <source>Blocked opening RSS article URL. The following article URL is pointing to local file and it may be malicious behaviour:
 %1</source>
-        <translation type="unfinished"></translation>
+        <translation>S-a blocat deschiderea URL-ului articolului RSS. Următorul URL al articolului indică către un fișier local și poate fi un comportament rău intenționat:
+%1</translation>
     </message>
     <message>
         <location filename="../gui/rss/rsswidget.cpp" line="483"/>
         <location filename="../gui/rss/rsswidget.cpp" line="490"/>
         <source>There are %1 more articles with the same issue.</source>
-        <translation type="unfinished"></translation>
+        <translation>Există încă %1 articole cu aceeași problemă.</translation>
     </message>
     <message>
         <location filename="../gui/rss/rsswidget.cpp" line="488"/>
         <source>The following article has no news URL provided:
 %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Următorul articol nu are furnizat niciun URL de știri:
+%1</translation>
     </message>
     <message>
         <location filename="../gui/rss/rsswidget.cpp" line="510"/>
@@ -9292,7 +9311,7 @@ Totuși, acele module au fost dezactivate.</translation>
     <message>
         <location filename="../gui/rss/rsswidget.cpp" line="691"/>
         <source>Feed: </source>
-        <translation type="unfinished"></translation>
+        <translation>Flux: </translation>
     </message>
     <message>
         <location filename="../gui/rss/rsswidget.cpp" line="693"/>
@@ -9302,7 +9321,7 @@ Totuși, acele module au fost dezactivate.</translation>
     <message>
         <location filename="../gui/rss/rsswidget.cpp" line="695"/>
         <source>Open link</source>
-        <translation type="unfinished"></translation>
+        <translation>Deschide legătura</translation>
     </message>
 </context>
 <context>
@@ -9315,7 +9334,7 @@ Totuși, acele module au fost dezactivate.</translation>
     <message>
         <location filename="../webui/api/searchcontroller.cpp" line="113"/>
         <source>Unable to create more than %1 concurrent searches.</source>
-        <translation type="unfinished"></translation>
+        <translation>Nu se pot crea mai mult de %1 căutări simultane.</translation>
     </message>
     <message>
         <location filename="../webui/api/searchcontroller.cpp" line="190"/>
@@ -9349,7 +9368,7 @@ Totuși, acele module au fost dezactivate.</translation>
     <message>
         <location filename="../base/search/searchdownloadhandler.cpp" line="71"/>
         <source>Error occurred when downloading torrent via search engine. Engine: &quot;%1&quot;. URL: &quot;%2&quot;. Error: &quot;%3&quot;.</source>
-        <translation type="unfinished"></translation>
+        <translation>A apărut o eroare la descărcarea torentului prin motorul de căutare. Motor: „%1". URL: „%2". Eroare: „%3".</translation>
     </message>
 </context>
 <context>
@@ -9357,42 +9376,42 @@ Totuși, acele module au fost dezactivate.</translation>
     <message>
         <location filename="../base/search/searchhandler.cpp" line="70"/>
         <source>Process failed to start</source>
-        <translation type="unfinished"></translation>
+        <translation>Procesul nu a reușit să pornească</translation>
     </message>
     <message>
         <location filename="../base/search/searchhandler.cpp" line="72"/>
         <source>Process crashed</source>
-        <translation type="unfinished"></translation>
+        <translation>Procesul s-a prăbușit</translation>
     </message>
     <message>
         <location filename="../base/search/searchhandler.cpp" line="74"/>
         <source>Process timed out</source>
-        <translation type="unfinished"></translation>
+        <translation>Procesul a expirat</translation>
     </message>
     <message>
         <location filename="../base/search/searchhandler.cpp" line="76"/>
         <source>Process write error</source>
-        <translation type="unfinished"></translation>
+        <translation>Eroare de scriere a procesului</translation>
     </message>
     <message>
         <location filename="../base/search/searchhandler.cpp" line="78"/>
         <source>Process read error</source>
-        <translation type="unfinished"></translation>
+        <translation>Eroare de citire a procesului</translation>
     </message>
     <message>
         <location filename="../base/search/searchhandler.cpp" line="80"/>
         <source>Process unknown error</source>
-        <translation type="unfinished"></translation>
+        <translation>Eroare necunoscută a procesului</translation>
     </message>
     <message>
         <location filename="../base/search/searchhandler.cpp" line="116"/>
         <source>Search process failed. Search query: &quot;%1&quot;. Category: &quot;%2&quot;. Engines: &quot;%3&quot;. Error: &quot;%4&quot;.</source>
-        <translation type="unfinished"></translation>
+        <translation>Procesul de căutare a eșuat. Interogare de căutare: „%1". Categorie: „%2". Motoare: „%3". Eroare: „%4".</translation>
     </message>
     <message>
         <location filename="../base/search/searchhandler.cpp" line="165"/>
         <source>Error occurred in search engine. Search query: &quot;%1&quot;. Category: &quot;%2&quot;. Engines: &quot;%3&quot;. Error: &quot;%4&quot;.</source>
-        <translation type="unfinished"></translation>
+        <translation>A apărut o eroare în motorul de căutare. Interogare de căutare: „%1". Categorie: „%2". Motoare: „%3". Eroare: „%4".</translation>
     </message>
 </context>
 <context>
@@ -9410,12 +9429,12 @@ Totuși, acele module au fost dezactivate.</translation>
     <message>
         <location filename="../gui/search/searchjobwidget.ui" line="46"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Some search engines search in torrent description and in torrent file names too. Whether such results will be shown in the list below is controlled by this mode.&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Everywhere &lt;/span&gt;disables filtering and shows everything returned by the search engines.&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Torrent names only&lt;/span&gt; shows only torrents whose names match the search query.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Unele motoare de căutare caută și în descrierea torentelor și în numele fișierelor torrent. Acest mod controlează dacă astfel de rezultate vor fi afișate în lista de mai jos.&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Oriunde &lt;/span&gt;dezactivează filtrarea și afișează tot ce este returnat de motoarele de căutare.&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Doar denumirile torentelor&lt;/span&gt; afișează doar torentele ale căror denumiri se potrivesc cu interogarea de căutare.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location filename="../gui/search/searchjobwidget.ui" line="69"/>
         <source>Set minimum and maximum allowed number of seeders</source>
-        <translation type="unfinished"></translation>
+        <translation>Setați numărul minim și maxim permis de surse</translation>
     </message>
     <message>
         <location filename="../gui/search/searchjobwidget.ui" line="79"/>
@@ -9430,7 +9449,7 @@ Totuși, acele module au fost dezactivate.</translation>
     <message>
         <location filename="../gui/search/searchjobwidget.ui" line="125"/>
         <source>Set minimum and maximum allowed size of a torrent</source>
-        <translation type="unfinished"></translation>
+        <translation>Setați dimensiunea minimă și maximă permisă a unui torent</translation>
     </message>
     <message>
         <location filename="../gui/search/searchjobwidget.ui" line="137"/>
@@ -9496,28 +9515,29 @@ Totuși, acele module au fost dezactivate.</translation>
     <message>
         <location filename="../gui/search/searchjobwidget.cpp" line="350"/>
         <source>Blocked opening search result description page URL. URL pointing to local file might be malicious behaviour. Name: &quot;%1&quot;. URL: &quot;%2&quot;.</source>
-        <translation type="unfinished"></translation>
+        <translation>S-a blocat deschiderea URL-ului paginii de descriere a rezultatului căutării. URL-ul care indică către un fișier local poate fi un comportament rău intenționat. Nume: „%1". URL: „%2".</translation>
     </message>
     <message>
         <location filename="../gui/search/searchjobwidget.cpp" line="361"/>
         <source>Blocked opening search result description page URL. The following result URL is pointing to local file and it may be malicious behaviour:
 %1</source>
-        <translation type="unfinished"></translation>
+        <translation>S-a blocat deschiderea URL-ului paginii de descriere a rezultatului căutării. Următorul URL al rezultatului indică către un fișier local și poate fi un comportament rău intenționat:
+%1</translation>
     </message>
     <message>
         <location filename="../gui/search/searchjobwidget.cpp" line="363"/>
         <source>There are %1 more results with the same issue.</source>
-        <translation type="unfinished"></translation>
+        <translation>Există încă %1 rezultate cu aceeași problemă.</translation>
     </message>
     <message>
         <location filename="../gui/search/searchjobwidget.cpp" line="368"/>
         <source>Entry &quot;%1&quot; has no description page URL provided.</source>
-        <translation type="unfinished"></translation>
+        <translation>Intrarea „%1" nu are furnizat niciun URL al paginii de descriere.</translation>
     </message>
     <message>
         <location filename="../gui/search/searchjobwidget.cpp" line="370"/>
         <source>There are %1 more entries with the same issue.</source>
-        <translation type="unfinished"></translation>
+        <translation>Există încă %1 intrări cu aceeași problemă.</translation>
     </message>
     <message>
         <location filename="../gui/search/searchjobwidget.cpp" line="451"/>
@@ -9603,17 +9623,17 @@ Totuși, acele module au fost dezactivate.</translation>
     <message>
         <location filename="../gui/search/searchjobwidget.cpp" line="112"/>
         <source>Engine</source>
-        <translation type="unfinished"></translation>
+        <translation>Motor</translation>
     </message>
     <message>
         <location filename="../gui/search/searchjobwidget.cpp" line="113"/>
         <source>Engine URL</source>
-        <translation type="unfinished"></translation>
+        <translation>URL Motor</translation>
     </message>
     <message>
         <location filename="../gui/search/searchjobwidget.cpp" line="114"/>
         <source>Published On</source>
-        <translation type="unfinished"></translation>
+        <translation>Publicat la</translation>
     </message>
     <message>
         <location filename="../gui/search/searchjobwidget.cpp" line="594"/>
@@ -9723,22 +9743,22 @@ Totuși, acele module au fost dezactivate.</translation>
     <message>
         <location filename="../base/search/searchpluginmanager.cpp" line="567"/>
         <source>Error occurred when fetching search engine capabilities. Error: &quot;%1&quot;.</source>
-        <translation type="unfinished"></translation>
+        <translation>A apărut o eroare la obținerea capabilităților motorului de căutare. Eroare: „%1".</translation>
     </message>
     <message>
         <location filename="../base/search/searchpluginmanager.cpp" line="650"/>
         <source>Plugin &quot;%1&quot; is outdated, updating to version %2</source>
-        <translation type="unfinished"></translation>
+        <translation>Extensia „%1" este învechită, se actualizează la versiunea %2</translation>
     </message>
     <message>
         <location filename="../base/search/searchpluginmanager.cpp" line="657"/>
         <source>Incorrect update info received for %1 out of %2 plugins.</source>
-        <translation type="unfinished"></translation>
+        <translation>S-au primit informații de actualizare incorecte pentru %1 din %2 extensii.</translation>
     </message>
     <message>
         <location filename="../base/search/searchpluginmanager.cpp" line="699"/>
         <source>Search plugin &apos;%1&apos; contains invalid version string (&apos;%2&apos;)</source>
-        <translation type="unfinished"></translation>
+        <translation>Extensia de căutare „%1" conține un șir de versiune nevalid („%2")</translation>
     </message>
 </context>
 <context>
@@ -9823,12 +9843,12 @@ Dați clic pe butonul „Module de căutare...” din colțul din dreapta-jos al
     <message>
         <location filename="../gui/search/searchwidget.cpp" line="831"/>
         <source>Refresh tab</source>
-        <translation type="unfinished"></translation>
+        <translation>Reîmprospătează fila</translation>
     </message>
     <message>
         <location filename="../gui/search/searchwidget.cpp" line="835"/>
         <source>Stop search</source>
-        <translation type="unfinished"></translation>
+        <translation>Oprește căutarea</translation>
     </message>
     <message>
         <location filename="../gui/search/searchwidget.cpp" line="882"/>
@@ -9863,32 +9883,32 @@ Dați clic pe butonul „Module de căutare...” din colțul din dreapta-jos al
     <message>
         <location filename="../gui/search/searchwidget.cpp" line="974"/>
         <source>Failed to load Search UI saved state data. File: &quot;%1&quot;. Error: &quot;%2&quot;</source>
-        <translation type="unfinished"></translation>
+        <translation>Nu s-au putut încărca datele salvate ale stării interfeței de căutare. Fișier: „%1". Eroare: „%2"</translation>
     </message>
     <message>
         <location filename="../gui/search/searchwidget.cpp" line="994"/>
         <source>Failed to load saved search results. Tab: &quot;%1&quot;. File: &quot;%2&quot;. Error: &quot;%3&quot;</source>
-        <translation type="unfinished"></translation>
+        <translation>Nu s-au putut încărca rezultatele de căutare salvate. Filă: „%1". Fișier: „%2". Eroare: „%3"</translation>
     </message>
     <message>
         <location filename="../gui/search/searchwidget.cpp" line="1026"/>
         <source>Failed to save Search UI state. File: &quot;%1&quot;. Error: &quot;%2&quot;</source>
-        <translation type="unfinished"></translation>
+        <translation>Nu s-a putut salva starea interfeței de căutare. Fișier: „%1". Eroare: „%2"</translation>
     </message>
     <message>
         <location filename="../gui/search/searchwidget.cpp" line="1058"/>
         <source>Failed to save search results. Tab: &quot;%1&quot;. File: &quot;%2&quot;. Error: &quot;%3&quot;</source>
-        <translation type="unfinished"></translation>
+        <translation>Nu s-au putut salva rezultatele de căutare. Filă: „%1". Fișier: „%2". Eroare: „%3"</translation>
     </message>
     <message>
         <location filename="../gui/search/searchwidget.cpp" line="1074"/>
         <source>Failed to load Search UI history. File: &quot;%1&quot;. Error: &quot;%2&quot;</source>
-        <translation type="unfinished"></translation>
+        <translation>Nu s-a putut încărca istoricul interfeței de căutare. Fișier: „%1". Eroare: „%2"</translation>
     </message>
     <message>
         <location filename="../gui/search/searchwidget.cpp" line="1088"/>
         <source>Failed to save search history. File: &quot;%1&quot;. Error: &quot;%2&quot;</source>
-        <translation type="unfinished"></translation>
+        <translation>Nu s-a putut salva istoricul de căutare. Fișier: „%1". Eroare: „%2"</translation>
     </message>
 </context>
 <context>
@@ -9896,7 +9916,7 @@ Dați clic pe butonul „Module de căutare...” din colțul din dreapta-jos al
     <message>
         <location filename="../base/settingsstorage.cpp" line="147"/>
         <source>Detected unclean program exit. Using fallback file to restore settings: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>S-a detectat o închidere necorespunzătoare a programului. Se folosește fișierul de rezervă pentru a restaura setările: %1</translation>
     </message>
     <message>
         <location filename="../base/settingsstorage.cpp" line="187"/>
@@ -9911,7 +9931,7 @@ Dați clic pe butonul „Module de căutare...” din colțul din dreapta-jos al
     <message>
         <location filename="../base/settingsstorage.cpp" line="193"/>
         <source>An unknown error occurred while trying to write the configuration file.</source>
-        <translation type="unfinished"></translation>
+        <translation>A apărut o eroare necunoscută când se încerca scrierea fișierului de configurație.</translation>
     </message>
 </context>
 <context>
@@ -10297,13 +10317,13 @@ Dați clic pe butonul „Module de căutare...” din colțul din dreapta-jos al
     <message>
         <location filename="../gui/statusbar.cpp" line="103"/>
         <source>Free space: N/A</source>
-        <translation type="unfinished"></translation>
+        <translation>Spațiu liber: N/A</translation>
     </message>
     <message>
         <location filename="../gui/statusbar.cpp" line="107"/>
         <location filename="../gui/statusbar.cpp" line="254"/>
         <source>External IP: N/A</source>
-        <translation type="unfinished"></translation>
+        <translation>IP extern: N/A</translation>
     </message>
     <message>
         <location filename="../gui/statusbar.cpp" line="111"/>
@@ -10336,17 +10356,17 @@ Dați clic pe butonul „Module de căutare...” din colțul din dreapta-jos al
     <message>
         <location filename="../gui/statusbar.cpp" line="240"/>
         <source>Free space: </source>
-        <translation type="unfinished"></translation>
+        <translation>Spațiu liber: </translation>
     </message>
     <message>
         <location filename="../gui/statusbar.cpp" line="260"/>
         <source>External IPs: %1, %2</source>
-        <translation type="unfinished"></translation>
+        <translation>IP-uri externe: %1, %2</translation>
     </message>
     <message>
         <location filename="../gui/statusbar.cpp" line="262"/>
         <source>External IP: %1%2</source>
-        <translation type="unfinished"></translation>
+        <translation>IP extern: %1%2</translation>
     </message>
     <message>
         <location filename="../gui/statusbar.cpp" line="312"/>
@@ -10385,12 +10405,12 @@ Dați clic pe butonul „Module de căutare...” din colțul din dreapta-jos al
     <message>
         <location filename="../gui/transferlistfilters/statusfilterwidget.cpp" line="59"/>
         <source>Running (0)</source>
-        <translation type="unfinished"></translation>
+        <translation>Rulează (0)</translation>
     </message>
     <message>
         <location filename="../gui/transferlistfilters/statusfilterwidget.cpp" line="62"/>
         <source>Stopped (0)</source>
-        <translation type="unfinished"></translation>
+        <translation>Oprite (0)</translation>
     </message>
     <message>
         <location filename="../gui/transferlistfilters/statusfilterwidget.cpp" line="65"/>
@@ -10455,12 +10475,12 @@ Dați clic pe butonul „Module de căutare...” din colțul din dreapta-jos al
     <message>
         <location filename="../gui/transferlistfilters/statusfilterwidget.cpp" line="170"/>
         <source>Running (%1)</source>
-        <translation type="unfinished"></translation>
+        <translation>Rulează (%1)</translation>
     </message>
     <message>
         <location filename="../gui/transferlistfilters/statusfilterwidget.cpp" line="171"/>
         <source>Stopped (%1)</source>
-        <translation type="unfinished"></translation>
+        <translation>Oprite (%1)</translation>
     </message>
     <message>
         <location filename="../gui/transferlistfilters/statusfilterwidget.cpp" line="221"/>
@@ -10576,7 +10596,7 @@ Dați clic pe butonul „Module de căutare...” din colțul din dreapta-jos al
     <message>
         <location filename="../gui/transferlistfilters/tagfilterwidget.cpp" line="167"/>
         <source>Add tag</source>
-        <translation type="unfinished"></translation>
+        <translation>Adaugă etichetă</translation>
     </message>
     <message>
         <location filename="../gui/transferlistfilters/tagfilterwidget.cpp" line="174"/>
@@ -10756,7 +10776,7 @@ Alegeți o denumire diferită și încercați iar.</translation>
     <message>
         <location filename="../gui/torrentcontentmodel.cpp" line="308"/>
         <source>The name is invalid: &quot;%1&quot;</source>
-        <translation type="unfinished"></translation>
+        <translation>Denumirea este nevalidă: „%1"</translation>
     </message>
 </context>
 <context>
@@ -10900,17 +10920,17 @@ Alegeți o denumire diferită și încercați iar.</translation>
     <message>
         <location filename="../webui/api/torrentcreatorcontroller.cpp" line="153"/>
         <source>Too many active tasks</source>
-        <translation type="unfinished"></translation>
+        <translation>Prea multe sarcini active</translation>
     </message>
     <message>
         <location filename="../webui/api/torrentcreatorcontroller.cpp" line="240"/>
         <source>Torrent creation is still unfinished.</source>
-        <translation type="unfinished"></translation>
+        <translation>Crearea torentului este încă nefinalizată.</translation>
     </message>
     <message>
         <location filename="../webui/api/torrentcreatorcontroller.cpp" line="243"/>
         <source>Torrent creation failed.</source>
-        <translation type="unfinished"></translation>
+        <translation>Crearea torentului a eșuat.</translation>
     </message>
 </context>
 <context>
@@ -11076,7 +11096,7 @@ Alegeți o denumire diferită și încercați iar.</translation>
     <message>
         <location filename="../gui/torrentcreatordialog.cpp" line="290"/>
         <source>Add torrent to transfer list failed.</source>
-        <translation type="unfinished"></translation>
+        <translation>Adăugarea torentului în lista de transferuri a eșuat.</translation>
     </message>
     <message>
         <location filename="../gui/torrentcreatordialog.cpp" line="290"/>
@@ -11104,17 +11124,17 @@ Alegeți o denumire diferită și încercați iar.</translation>
     <message>
         <location filename="../base/torrentfileswatcher.cpp" line="169"/>
         <source>Failed to load Watched Folders configuration. %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Nu s-a putut încărca configurația pentru dosarele urmărite. %1</translation>
     </message>
     <message>
         <location filename="../base/torrentfileswatcher.cpp" line="177"/>
         <source>Failed to parse Watched Folders configuration from %1. Error: &quot;%2&quot;</source>
-        <translation type="unfinished"></translation>
+        <translation>Nu s-a putut analiza configurația dosarelor urmărite din %1. Eroare: „%2"</translation>
     </message>
     <message>
         <location filename="../base/torrentfileswatcher.cpp" line="184"/>
         <source>Failed to load Watched Folders configuration from %1. Error: &quot;Invalid data format.&quot;</source>
-        <translation type="unfinished"></translation>
+        <translation>Nu s-a putut încărca configurația dosarelor urmărite din %1. Eroare: „Format de date nevalid."</translation>
     </message>
     <message>
         <location filename="../base/torrentfileswatcher.cpp" line="257"/>
@@ -11137,22 +11157,22 @@ Alegeți o denumire diferită și încercați iar.</translation>
     <message>
         <location filename="../base/torrentfileswatcher.cpp" line="412"/>
         <source>Invalid Magnet URI. URI: %1. Reason: %2</source>
-        <translation type="unfinished"></translation>
+        <translation>URI Magnet nevalid. URI: %1. Motiv: %2</translation>
     </message>
     <message>
         <location filename="../base/torrentfileswatcher.cpp" line="420"/>
         <source>Magnet file too big. File: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Fișierul magnet este prea mare. Fișier: %1</translation>
     </message>
     <message>
         <location filename="../base/torrentfileswatcher.cpp" line="425"/>
         <source>Failed to open magnet file: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Nu s-a putut deschide fișierul magnet: %1</translation>
     </message>
     <message>
         <location filename="../base/torrentfileswatcher.cpp" line="495"/>
         <source>Rejecting failed torrent file: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Se respinge fișierul torrent eșuat: %1</translation>
     </message>
     <message>
         <location filename="../base/torrentfileswatcher.cpp" line="534"/>
@@ -11195,7 +11215,7 @@ Alegeți o denumire diferită și încercați iar.</translation>
     <message>
         <location filename="../gui/torrentoptionsdialog.ui" line="162"/>
         <source>Torrent Share Limits</source>
-        <translation type="unfinished"></translation>
+        <translation>Limite de partajare torent</translation>
     </message>
     <message>
         <location filename="../gui/torrentoptionsdialog.ui" line="122"/>
@@ -11211,7 +11231,7 @@ Alegeți o denumire diferită și încercați iar.</translation>
     <message>
         <location filename="../gui/torrentoptionsdialog.ui" line="86"/>
         <source>Torrent Speed Limits</source>
-        <translation type="unfinished"></translation>
+        <translation>Limite de viteză torent</translation>
     </message>
     <message>
         <location filename="../gui/torrentoptionsdialog.ui" line="109"/>
@@ -11293,12 +11313,12 @@ Alegeți o denumire diferită și încercați iar.</translation>
         <location filename="../gui/torrentsharelimitswidget.ui" line="82"/>
         <location filename="../gui/torrentsharelimitswidget.ui" line="127"/>
         <source>Set to</source>
-        <translation type="unfinished"></translation>
+        <translation>Setează la</translation>
     </message>
     <message>
         <location filename="../gui/torrentsharelimitswidget.ui" line="61"/>
         <source>Seeding time:</source>
-        <translation type="unfinished"></translation>
+        <translation>Timp de contribuire:</translation>
     </message>
     <message>
         <location filename="../gui/torrentsharelimitswidget.ui" line="93"/>
@@ -11314,12 +11334,12 @@ Alegeți o denumire diferită și încercați iar.</translation>
     <message>
         <location filename="../gui/torrentsharelimitswidget.ui" line="106"/>
         <source>Inactive seeding time:</source>
-        <translation type="unfinished"></translation>
+        <translation>Timp de contribuire inactiv:</translation>
     </message>
     <message>
         <location filename="../gui/torrentsharelimitswidget.ui" line="155"/>
         <source>Action when the limit is reached:</source>
-        <translation type="unfinished"></translation>
+        <translation>Acțiune când se atinge limita:</translation>
     </message>
     <message>
         <location filename="../gui/torrentsharelimitswidget.ui" line="171"/>
@@ -11334,7 +11354,7 @@ Alegeți o denumire diferită și încercați iar.</translation>
     <message>
         <location filename="../gui/torrentsharelimitswidget.ui" line="181"/>
         <source>Remove torrent and its content</source>
-        <translation type="unfinished"></translation>
+        <translation>Elimină torentul și conținutul său</translation>
     </message>
     <message>
         <location filename="../gui/torrentsharelimitswidget.ui" line="186"/>
@@ -11357,7 +11377,7 @@ Alegeți o denumire diferită și încercați iar.</translation>
     <message>
         <location filename="../gui/torrenttagsdialog.cpp" line="100"/>
         <source>Add tag</source>
-        <translation type="unfinished"></translation>
+        <translation>Adaugă etichetă</translation>
     </message>
     <message>
         <location filename="../gui/torrenttagsdialog.cpp" line="101"/>
@@ -11372,7 +11392,7 @@ Alegeți o denumire diferită și încercați iar.</translation>
     <message>
         <location filename="../gui/torrenttagsdialog.cpp" line="107"/>
         <source>Tag name &apos;%1&apos; is invalid.</source>
-        <translation type="unfinished"></translation>
+        <translation>Numele etichetei „%1" este nevalid.</translation>
     </message>
     <message>
         <location filename="../gui/torrenttagsdialog.cpp" line="111"/>
@@ -11405,63 +11425,63 @@ Alegeți o denumire diferită și încercați iar.</translation>
     <message>
         <location filename="../webui/api/torrentscontroller.cpp" line="1049"/>
         <source>Cannot specify filePriorities when adding multiple torrents</source>
-        <translation type="unfinished"></translation>
+        <translation>Nu se pot specifica filePriorities când se adaugă torente multiple</translation>
     </message>
     <message>
         <location filename="../webui/api/torrentscontroller.cpp" line="1051"/>
         <source>Cannot specify filePriorities when uploading torrent files</source>
-        <translation type="unfinished"></translation>
+        <translation>Nu se pot specifica filePriorities când se încarcă fișiere torrent</translation>
     </message>
     <message>
         <location filename="../webui/api/torrentscontroller.cpp" line="1065"/>
         <source>`downloader` must be a valid search plugin</source>
-        <translation type="unfinished"></translation>
+        <translation>`downloader` trebuie să fie un plugin de căutare valid</translation>
     </message>
     <message>
         <location filename="../webui/api/torrentscontroller.cpp" line="1124"/>
         <source>Length of filePriorities must equal number of files in torrent</source>
-        <translation type="unfinished"></translation>
+        <translation>Lungimea filePriorities trebuie să fie egală cu numărul de fișiere din torent</translation>
     </message>
     <message>
         <location filename="../webui/api/torrentscontroller.cpp" line="1141"/>
         <location filename="../webui/api/torrentscontroller.cpp" line="1156"/>
         <source>`filePriorities` may only be specified when metadata has already been fetched</source>
-        <translation type="unfinished"></translation>
+        <translation>`filePriorities` poate fi specificat doar când metadatele au fost deja obținute</translation>
     </message>
     <message>
         <location filename="../webui/api/torrentscontroller.cpp" line="1242"/>
         <source>Must specify at least one of [newUrl, tier]</source>
-        <translation type="unfinished"></translation>
+        <translation>Trebuie specificat cel puțin unul dintre [newUrl, tier]</translation>
     </message>
     <message>
         <location filename="../webui/api/torrentscontroller.cpp" line="1250"/>
         <source>tier must be an integer</source>
-        <translation type="unfinished"></translation>
+        <translation>tier trebuie să fie un număr întreg</translation>
     </message>
     <message>
         <location filename="../webui/api/torrentscontroller.cpp" line="1252"/>
         <source>tier must be between 0 and 255</source>
-        <translation type="unfinished"></translation>
+        <translation>tier trebuie să fie între 0 și 255</translation>
     </message>
     <message>
         <location filename="../webui/api/torrentscontroller.cpp" line="1262"/>
         <source>New tracker URL is invalid</source>
-        <translation type="unfinished"></translation>
+        <translation>URL-ul noului urmăritor este nevalid</translation>
     </message>
     <message>
         <location filename="../webui/api/torrentscontroller.cpp" line="1280"/>
         <source>New tracker URL already exists</source>
-        <translation type="unfinished"></translation>
+        <translation>URL-ul noului urmăritor există deja</translation>
     </message>
     <message>
         <location filename="../webui/api/torrentscontroller.cpp" line="1303"/>
         <source>Tracker not found</source>
-        <translation type="unfinished"></translation>
+        <translation>Urmăritorul nu a fost găsit</translation>
     </message>
     <message>
         <location filename="../webui/api/torrentscontroller.cpp" line="1344"/>
         <source>No valid peers were specified</source>
-        <translation type="unfinished"></translation>
+        <translation>Nu au fost specificați parteneri valizi</translation>
     </message>
     <message>
         <location filename="../webui/api/torrentscontroller.cpp" line="1400"/>
@@ -11517,73 +11537,73 @@ Alegeți o denumire diferită și încercați iar.</translation>
     <message>
         <location filename="../webui/api/torrentscontroller.cpp" line="1995"/>
         <source>File name has invalid characters</source>
-        <translation type="unfinished"></translation>
+        <translation>Numele fișierului conține caractere nevalide</translation>
     </message>
     <message>
         <location filename="../webui/api/torrentscontroller.cpp" line="2023"/>
         <source>Folder name has invalid characters</source>
-        <translation type="unfinished"></translation>
+        <translation>Numele dosarului conține caractere nevalide</translation>
     </message>
     <message>
         <location filename="../webui/api/torrentscontroller.cpp" line="2056"/>
         <source>Unable to export torrent file. Error: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Nu s-a putut exporta fișierul torrent. Eroare: %1</translation>
     </message>
     <message>
         <location filename="../webui/api/torrentscontroller.cpp" line="2110"/>
         <location filename="../webui/api/torrentscontroller.cpp" line="2218"/>
         <source>Must specify URI or hash</source>
-        <translation type="unfinished"></translation>
+        <translation>Trebuie specificat URI sau hash</translation>
     </message>
     <message>
         <location filename="../webui/api/torrentscontroller.cpp" line="2114"/>
         <source>downloader must be a valid search plugin</source>
-        <translation type="unfinished"></translation>
+        <translation>downloader trebuie să fie un plugin de căutare valid</translation>
     </message>
     <message>
         <location filename="../webui/api/torrentscontroller.cpp" line="2145"/>
         <source>Unable to download metadata for &apos;%1&apos;</source>
-        <translation type="unfinished"></translation>
+        <translation>Nu s-au putut descărca metadatele pentru „%1"</translation>
     </message>
     <message>
         <location filename="../webui/api/torrentscontroller.cpp" line="2183"/>
         <source>Unable to parse &apos;%1&apos;</source>
-        <translation type="unfinished"></translation>
+        <translation>Nu s-a putut analiza „%1"</translation>
     </message>
     <message>
         <location filename="../webui/api/torrentscontroller.cpp" line="2192"/>
         <source>Must specify torrent file(s)</source>
-        <translation type="unfinished"></translation>
+        <translation>Trebuie specificat fișier(e) torrent</translation>
     </message>
     <message>
         <location filename="../webui/api/torrentscontroller.cpp" line="2205"/>
         <source>&apos;%1&apos; is not a valid torrent file.</source>
-        <translation type="unfinished"></translation>
+        <translation>„%1" nu este un fișier torrent valid.</translation>
     </message>
     <message>
         <location filename="../webui/api/torrentscontroller.cpp" line="2234"/>
         <source>Metadata is not yet available</source>
-        <translation type="unfinished"></translation>
+        <translation>Metadatele nu sunt încă disponibile</translation>
     </message>
     <message>
         <location filename="../webui/api/torrentscontroller.cpp" line="2238"/>
         <source>Unable to export torrent metadata. Error: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Nu s-au putut exporta metadatele torentului. Eroare: %1</translation>
     </message>
     <message>
         <location filename="../webui/api/torrentscontroller.cpp" line="2262"/>
         <source>Parse magnet URI failed. URI: &quot;%1&quot;. Error: &quot;%2&quot;.</source>
-        <translation type="unfinished"></translation>
+        <translation>Analiza URI-ului magnet a eșuat. URI: „%1". Eroare: „%2".</translation>
     </message>
     <message>
         <location filename="../webui/api/torrentscontroller.cpp" line="2308"/>
         <source>Reading downloaded torrent data failed. Data: &quot;%1&quot;. Error: &quot;%2&quot;.</source>
-        <translation type="unfinished"></translation>
+        <translation>Citirea datelor torentului descărcat a eșuat. Date: „%1". Eroare: „%2".</translation>
     </message>
     <message>
         <location filename="../webui/api/torrentscontroller.cpp" line="2324"/>
         <source>Parse torrent failed. URL: &quot;%1&quot;. Error: &quot;%2&quot;.</source>
-        <translation type="unfinished"></translation>
+        <translation>Analiza torentului a eșuat. URL: „%1". Eroare: „%2".</translation>
     </message>
     <message>
         <location filename="../webui/api/torrentscontroller.cpp" line="1637"/>
@@ -11593,12 +11613,12 @@ Alegeți o denumire diferită și încercați iar.</translation>
     <message>
         <location filename="../webui/api/torrentscontroller.cpp" line="391"/>
         <source>&quot;%1&quot; is not a valid URL</source>
-        <translation type="unfinished"></translation>
+        <translation>„%1" nu este un URL valid</translation>
     </message>
     <message>
         <location filename="../webui/api/torrentscontroller.cpp" line="394"/>
         <source>URL scheme must be one of [%1]</source>
-        <translation type="unfinished"></translation>
+        <translation>Schema URL trebuie să fie una dintre [%1]</translation>
     </message>
     <message>
         <location filename="../webui/api/torrentscontroller.cpp" line="603"/>
@@ -11608,17 +11628,17 @@ Alegeți o denumire diferită și încercați iar.</translation>
     <message>
         <location filename="../webui/api/torrentscontroller.cpp" line="871"/>
         <source>&quot;%1&quot; is not an existing URL</source>
-        <translation type="unfinished"></translation>
+        <translation>„%1" nu este un URL existent</translation>
     </message>
     <message>
         <location filename="../webui/api/torrentscontroller.cpp" line="939"/>
         <source>&quot;%1&quot; is not a valid file index.</source>
-        <translation type="unfinished"></translation>
+        <translation>„%1" nu este un index de fișier valid.</translation>
     </message>
     <message>
         <location filename="../webui/api/torrentscontroller.cpp" line="941"/>
         <source>Index %1 is out of bounds.</source>
-        <translation type="unfinished"></translation>
+        <translation>Indexul %1 este în afara limitelor.</translation>
     </message>
     <message>
         <location filename="../webui/api/torrentscontroller.cpp" line="1666"/>
@@ -11711,7 +11731,7 @@ Alegeți o denumire diferită și încercați iar.</translation>
     <message>
         <location filename="../gui/trackerlist/trackerlistmodel.cpp" line="239"/>
         <source>Unreachable</source>
-        <translation type="unfinished"></translation>
+        <translation>Inaccesibil</translation>
     </message>
     <message>
         <location filename="../gui/trackerlist/trackerlistmodel.cpp" line="241"/>
@@ -11721,27 +11741,27 @@ Alegeți o denumire diferită și încercați iar.</translation>
     <message>
         <location filename="../gui/trackerlist/trackerlistmodel.cpp" line="244"/>
         <source>Invalid state!</source>
-        <translation type="unfinished"></translation>
+        <translation>Stare nevalidă!</translation>
     </message>
     <message>
         <location filename="../gui/trackerlist/trackerlistmodel.cpp" line="502"/>
         <source>URL/Announce Endpoint</source>
-        <translation type="unfinished"></translation>
+        <translation>URL/Punct final anunț</translation>
     </message>
     <message>
         <location filename="../gui/trackerlist/trackerlistmodel.cpp" line="506"/>
         <source>BT Protocol</source>
-        <translation type="unfinished"></translation>
+        <translation>Protocol BT</translation>
     </message>
     <message>
         <location filename="../gui/trackerlist/trackerlistmodel.cpp" line="520"/>
         <source>Next Announce</source>
-        <translation type="unfinished"></translation>
+        <translation>Următorul anunț</translation>
     </message>
     <message>
         <location filename="../gui/trackerlist/trackerlistmodel.cpp" line="522"/>
         <source>Min Announce</source>
-        <translation type="unfinished"></translation>
+        <translation>Anunț minim</translation>
     </message>
     <message>
         <location filename="../gui/trackerlist/trackerlistmodel.cpp" line="504"/>
@@ -11926,7 +11946,7 @@ Alegeți o denumire diferită și încercați iar.</translation>
     <message>
         <location filename="../gui/transferlistfilters/trackersfilterwidget.cpp" line="103"/>
         <source>Other error (%1)</source>
-        <translation type="unfinished"></translation>
+        <translation>Altă eroare (%1)</translation>
     </message>
     <message>
         <location filename="../gui/transferlistfilters/trackersfilterwidget.cpp" line="595"/>
@@ -11951,7 +11971,7 @@ Alegeți o denumire diferită și încercați iar.</translation>
     <message>
         <location filename="../gui/transferlistfilters/trackersfilterwidget.cpp" line="669"/>
         <source>Removal confirmation</source>
-        <translation type="unfinished"></translation>
+        <translation>Confirmare eliminare</translation>
     </message>
     <message>
         <location filename="../gui/transferlistfilters/trackersfilterwidget.cpp" line="670"/>
@@ -11975,7 +11995,7 @@ Alegeți o denumire diferită și încercați iar.</translation>
     <message>
         <location filename="../webui/api/transfercontroller.cpp" line="141"/>
         <source>&apos;mode&apos;: invalid argument</source>
-        <translation type="unfinished"></translation>
+        <translation>„mode": argument nevalid</translation>
     </message>
 </context>
 <context>
@@ -12149,7 +12169,7 @@ Alegeți o denumire diferită și încercați iar.</translation>
     <message>
         <location filename="../gui/transferlistmodel.cpp" line="170"/>
         <source>Popularity</source>
-        <translation type="unfinished"></translation>
+        <translation>Popularitate</translation>
     </message>
     <message>
         <location filename="../gui/transferlistmodel.cpp" line="171"/>
@@ -12312,12 +12332,12 @@ Alegeți o denumire diferită și încercați iar.</translation>
         <location filename="../gui/transferlistmodel.cpp" line="196"/>
         <source>Private</source>
         <comment>Flags private torrents</comment>
-        <translation type="unfinished"></translation>
+        <translation>P</translation>
     </message>
     <message>
         <location filename="../gui/transferlistmodel.cpp" line="204"/>
         <source>Ratio / Time Active (in months), indicates how popular the torrent is</source>
-        <translation type="unfinished"></translation>
+        <translation>Raport / Timp activ (în luni), indică cât de popular este torentul</translation>
     </message>
     <message>
         <location filename="../gui/transferlistmodel.cpp" line="258"/>
@@ -12409,7 +12429,7 @@ Alegeți o denumire diferită și încercați iar.</translation>
     <message>
         <location filename="../gui/transferlistwidget.cpp" line="835"/>
         <source>Export .torrent file failed. Torrent: &quot;%1&quot;. Save path: &quot;%2&quot;. Reason: &quot;%3&quot;</source>
-        <translation type="unfinished"></translation>
+        <translation>Exportul fișierului .torrent a eșuat. Torent: „%1". Cale salvare: „%2". Motiv: „%3"</translation>
     </message>
     <message>
         <source>A file with the same name already exists</source>
@@ -12418,7 +12438,7 @@ Alegeți o denumire diferită și încercați iar.</translation>
     <message>
         <location filename="../gui/transferlistwidget.cpp" line="860"/>
         <source>Export .torrent file error</source>
-        <translation type="unfinished"></translation>
+        <translation>Eroare la exportul fișierului .torrent</translation>
     </message>
     <message>
         <location filename="../gui/transferlistwidget.cpp" line="871"/>
@@ -12532,7 +12552,7 @@ Alegeți o denumire diferită și încercați iar.</translation>
     <message>
         <location filename="../gui/transferlistwidget.cpp" line="1017"/>
         <source>Content &amp;Path</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Cale conținut</translation>
     </message>
     <message>
         <location filename="../gui/transferlistwidget.cpp" line="1021"/>
@@ -12586,7 +12606,7 @@ Alegeți o denumire diferită și încercați iar.</translation>
     <message>
         <location filename="../gui/transferlistwidget.cpp" line="1278"/>
         <source>Can not force reannounce if torrent is Stopped/Queued/Errored/Checking</source>
-        <translation type="unfinished"></translation>
+        <translation>Nu se poate forța reanunțul dacă torentul este Oprit/În coadă/Eroare/Verificare</translation>
     </message>
     <message>
         <location filename="../gui/transferlistwidget.cpp" line="1285"/>
@@ -12601,7 +12621,7 @@ Alegeți o denumire diferită și încercați iar.</translation>
     <message>
         <location filename="../gui/transferlistwidget.cpp" line="1303"/>
         <source>Exported torrent is not necessarily the same as the imported</source>
-        <translation type="unfinished"></translation>
+        <translation>Torentul exportat nu este neapărat același cu cel importat</translation>
     </message>
     <message>
         <location filename="../gui/transferlistwidget.cpp" line="1023"/>
@@ -12611,30 +12631,30 @@ Alegeți o denumire diferită și încercați iar.</translation>
     <message>
         <location filename="../gui/transferlistwidget.cpp" line="775"/>
         <source>Add tags</source>
-        <translation type="unfinished"></translation>
+        <translation>Adaugă etichete</translation>
     </message>
     <message>
         <location filename="../gui/transferlistwidget.cpp" line="861"/>
         <source>Errors occurred when exporting .torrent files. Check execution log for details.</source>
-        <translation type="unfinished"></translation>
+        <translation>Au apărut erori la exportul fișierelor .torrent. Verificați jurnalul de execuție pentru detalii.</translation>
     </message>
     <message>
         <location filename="../gui/transferlistwidget.cpp" line="977"/>
         <source>&amp;Start</source>
         <comment>Resume/start the torrent</comment>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Pornește</translation>
     </message>
     <message>
         <location filename="../gui/transferlistwidget.cpp" line="979"/>
         <source>Sto&amp;p</source>
         <comment>Stop the torrent</comment>
-        <translation type="unfinished"></translation>
+        <translation>O&amp;prește</translation>
     </message>
     <message>
         <location filename="../gui/transferlistwidget.cpp" line="981"/>
         <source>Force Star&amp;t</source>
         <comment>Force Resume/start the torrent</comment>
-        <translation type="unfinished"></translation>
+        <translation>Pornire &amp;forțată</translation>
     </message>
     <message>
         <location filename="../gui/transferlistwidget.cpp" line="983"/>
@@ -12668,7 +12688,7 @@ Alegeți o denumire diferită și încercați iar.</translation>
     <message>
         <location filename="../gui/uithemedialog.ui" line="14"/>
         <source>UI Theme Configuration</source>
-        <translation type="unfinished"></translation>
+        <translation>Configurare temă UI</translation>
     </message>
     <message>
         <location filename="../gui/uithemedialog.ui" line="33"/>
@@ -12678,7 +12698,7 @@ Alegeți o denumire diferită și încercați iar.</translation>
     <message>
         <location filename="../gui/uithemedialog.ui" line="78"/>
         <source>Note that some custom colors may not be applied in some desktop environments.</source>
-        <translation type="unfinished"></translation>
+        <translation>Rețineți că unele culori personalizate pot să nu fie aplicate în anumite medii de desktop.</translation>
     </message>
     <message>
         <location filename="../gui/uithemedialog.ui" line="100"/>
@@ -12710,28 +12730,28 @@ Alegeți o denumire diferită și încercați iar.</translation>
     <message>
         <location filename="../gui/uithemedialog.cpp" line="269"/>
         <source>UI Theme Configuration.</source>
-        <translation type="unfinished"></translation>
+        <translation>Configurare temă UI.</translation>
     </message>
     <message>
         <location filename="../gui/uithemedialog.cpp" line="270"/>
         <source>The UI Theme changes could not be fully applied. The details can be found in the Log.</source>
-        <translation type="unfinished"></translation>
+        <translation>Modificările temei UI nu au putut fi aplicate complet. Detaliile pot fi găsite în Jurnal.</translation>
     </message>
     <message>
         <location filename="../gui/uithemedialog.cpp" line="354"/>
         <source>Couldn&apos;t save UI Theme configuration. Reason: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Nu s-a putut salva configurația temei UI. Motiv: %1</translation>
     </message>
     <message>
         <location filename="../gui/uithemedialog.cpp" line="385"/>
         <location filename="../gui/uithemedialog.cpp" line="394"/>
         <source>Couldn&apos;t remove icon file. File: %1.</source>
-        <translation type="unfinished"></translation>
+        <translation>Nu s-a putut elimina fișierul pictogramă. Fișier: %1.</translation>
     </message>
     <message>
         <location filename="../gui/uithemedialog.cpp" line="403"/>
         <source>Couldn&apos;t copy icon file. Source: %1. Destination: %2.</source>
-        <translation type="unfinished"></translation>
+        <translation>Nu s-a putut copia fișierul pictogramă. Sursă: %1. Destinație: %2.</translation>
     </message>
 </context>
 <context>
@@ -12739,7 +12759,7 @@ Alegeți o denumire diferită și încercați iar.</translation>
     <message>
         <location filename="../gui/uithememanager.cpp" line="83"/>
         <source>Set app style failed. Unknown style: &quot;%1&quot;</source>
-        <translation type="unfinished"></translation>
+        <translation>Setarea stilului aplicației a eșuat. Stil necunoscut: „%1"</translation>
     </message>
     <message>
         <location filename="../gui/uithememanager.cpp" line="103"/>
@@ -12752,12 +12772,12 @@ Alegeți o denumire diferită și încercați iar.</translation>
     <message>
         <location filename="../gui/uithemesource.cpp" line="54"/>
         <source>Couldn&apos;t parse UI Theme configuration file. Reason: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Nu s-a putut analiza fișierul de configurare a temei UI. Motiv: %1</translation>
     </message>
     <message>
         <location filename="../gui/uithemesource.cpp" line="61"/>
         <source>UI Theme configuration file has invalid format. Reason: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Fișierul de configurare a temei UI are un format nevalid. Motiv: %1</translation>
     </message>
     <message>
         <location filename="../gui/uithemesource.cpp" line="62"/>
@@ -12775,12 +12795,12 @@ Alegeți o denumire diferită și încercați iar.</translation>
     <message>
         <location filename="../app/upgrade.cpp" line="59"/>
         <source>Migrate preferences failed: WebUI https, file: &quot;%1&quot;, error: &quot;%2&quot;</source>
-        <translation type="unfinished"></translation>
+        <translation>Migrarea preferințelor a eșuat: WebUI https, fișier: „%1", eroare: „%2"</translation>
     </message>
     <message>
         <location filename="../app/upgrade.cpp" line="74"/>
         <source>Migrated preferences: WebUI https, exported data to file: &quot;%1&quot;</source>
-        <translation type="unfinished"></translation>
+        <translation>Preferințe migrate: WebUI https, date exportate în fișier: „%1"</translation>
     </message>
     <message>
         <location filename="../app/upgrade.cpp" line="166"/>
@@ -12789,7 +12809,7 @@ Alegeți o denumire diferită și încercați iar.</translation>
         <location filename="../app/upgrade.cpp" line="366"/>
         <location filename="../app/upgrade.cpp" line="464"/>
         <source>Invalid value found in configuration file, reverting it to default. Key: &quot;%1&quot;. Invalid value: &quot;%2&quot;.</source>
-        <translation type="unfinished"></translation>
+        <translation>S-a găsit o valoare nevalidă în fișierul de configurare, se revine la valoarea implicită. Cheie: „%1". Valoare nevalidă: „%2".</translation>
     </message>
 </context>
 <context>
@@ -12797,27 +12817,27 @@ Alegeți o denumire diferită și încercați iar.</translation>
     <message>
         <location filename="../base/utils/foreignapps.cpp" line="91"/>
         <source>Found Python executable. Name: &quot;%1&quot;. Version: &quot;%2&quot;</source>
-        <translation type="unfinished"></translation>
+        <translation>S-a găsit executabilul Python. Nume: „%1". Versiune: „%2"</translation>
     </message>
     <message>
         <location filename="../base/utils/foreignapps.cpp" line="243"/>
         <source>Python failed to meet minimum version requirement. Path: &quot;%1&quot;. Found version: &quot;%2&quot;. Minimum supported version: &quot;%3&quot;.</source>
-        <translation type="unfinished"></translation>
+        <translation>Python nu îndeplinește cerința versiunii minime. Cale: „%1". Versiune găsită: „%2". Versiune minimă suportată: „%3".</translation>
     </message>
     <message>
         <location filename="../base/utils/foreignapps.cpp" line="258"/>
         <source>Failed to find Python executable. Path: &quot;%1&quot;.</source>
-        <translation type="unfinished"></translation>
+        <translation>Nu s-a găsit executabilul Python. Cale: „%1".</translation>
     </message>
     <message>
         <location filename="../base/utils/foreignapps.cpp" line="282"/>
         <source>Failed to find `%1` executable in PATH environment variable. PATH: &quot;%2&quot;</source>
-        <translation type="unfinished"></translation>
+        <translation>Nu s-a găsit executabilul `%1` în variabila de mediu PATH. PATH: „%2"</translation>
     </message>
     <message>
         <location filename="../base/utils/foreignapps.cpp" line="301"/>
         <source>Failed to find Python executable</source>
-        <translation type="unfinished"></translation>
+        <translation>Nu s-a găsit executabilul Python</translation>
     </message>
 </context>
 <context>
@@ -12825,27 +12845,27 @@ Alegeți o denumire diferită și încercați iar.</translation>
     <message>
         <location filename="../base/utils/io.cpp" line="83"/>
         <source>File open error. File: &quot;%1&quot;. Error: &quot;%2&quot;</source>
-        <translation type="unfinished"></translation>
+        <translation>Eroare la deschiderea fișierului. Fișier: „%1". Eroare: „%2"</translation>
     </message>
     <message>
         <location filename="../base/utils/io.cpp" line="91"/>
         <source>File size exceeds limit. File: &quot;%1&quot;. File size: %2. Size limit: %3</source>
-        <translation type="unfinished"></translation>
+        <translation>Dimensiunea fișierului depășește limita. Fișier: „%1". Dimensiune fișier: %2. Limită dimensiune: %3</translation>
     </message>
     <message>
         <location filename="../base/utils/io.cpp" line="97"/>
         <source>File size exceeds data size limit. File: &quot;%1&quot;. File size: %2. Array limit: %3</source>
-        <translation type="unfinished"></translation>
+        <translation>Dimensiunea fișierului depășește limita de date. Fișier: „%1". Dimensiune fișier: %2. Limită matrice: %3</translation>
     </message>
     <message>
         <location filename="../base/utils/io.cpp" line="107"/>
         <source>File read error. File: &quot;%1&quot;. Error: &quot;%2&quot;</source>
-        <translation type="unfinished"></translation>
+        <translation>Eroare la citirea fișierului. Fișier: „%1". Eroare: „%2"</translation>
     </message>
     <message>
         <location filename="../base/utils/io.cpp" line="122"/>
         <source>Read size mismatch. File: &quot;%1&quot;. Expected: %2. Actual: %3</source>
-        <translation type="unfinished"></translation>
+        <translation>Nepotrivire dimensiune citită. Fișier: „%1". Așteptat: %2. Real: %3</translation>
     </message>
 </context>
 <context>
@@ -12858,7 +12878,7 @@ Alegeți o denumire diferită și încercați iar.</translation>
     <message>
         <location filename="../gui/watchedfolderoptionsdialog.ui" line="22"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Will watch the folder and all its subfolders. In Manual torrent management mode it will also add subfolder name to the selected Save path.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Va urmări dosarul și toate subdosarele sale. În modul de gestionare manuală a torentelor va adăuga și numele subdosarului la calea de salvare selectată.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location filename="../gui/watchedfolderoptionsdialog.ui" line="25"/>
@@ -12919,57 +12939,57 @@ Alegeți o denumire diferită și încercați iar.</translation>
     <message>
         <location filename="../webui/webapplication.cpp" line="438"/>
         <source>Using built-in WebUI.</source>
-        <translation type="unfinished"></translation>
+        <translation>Se folosește WebUI-ul încorporat.</translation>
     </message>
     <message>
         <location filename="../webui/webapplication.cpp" line="440"/>
         <source>Using custom WebUI. Location: &quot;%1&quot;.</source>
-        <translation type="unfinished"></translation>
+        <translation>Se folosește WebUI personalizat. Locație: „%1".</translation>
     </message>
     <message>
         <location filename="../webui/webapplication.cpp" line="452"/>
         <source>WebUI translation for selected locale (%1) has been successfully loaded.</source>
-        <translation type="unfinished"></translation>
+        <translation>Traducerea WebUI pentru limba selectată (%1) a fost încărcată cu succes.</translation>
     </message>
     <message>
         <location filename="../webui/webapplication.cpp" line="457"/>
         <source>Couldn&apos;t load WebUI translation for selected locale (%1).</source>
-        <translation type="unfinished"></translation>
+        <translation>Nu s-a putut încărca traducerea WebUI pentru limba selectată (%1).</translation>
     </message>
     <message>
         <location filename="../webui/webapplication.cpp" line="514"/>
         <source>Missing &apos;:&apos; separator in WebUI custom HTTP header: &quot;%1&quot;</source>
-        <translation type="unfinished"></translation>
+        <translation>Lipsește separatorul „:" în antetul HTTP personalizat WebUI: „%1"</translation>
     </message>
     <message>
         <location filename="../webui/webapplication.cpp" line="581"/>
         <source>Web server error. %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Eroare servitor web. %1</translation>
     </message>
     <message>
         <location filename="../webui/webapplication.cpp" line="601"/>
         <source>Web server error. Unknown error.</source>
-        <translation type="unfinished"></translation>
+        <translation>Eroare servitor web. Eroare necunoscută.</translation>
     </message>
     <message>
         <location filename="../webui/webapplication.cpp" line="893"/>
         <source>WebUI: Origin header &amp; Target origin mismatch! Source IP: &apos;%1&apos;. Origin header: &apos;%2&apos;. Target origin: &apos;%3&apos;</source>
-        <translation type="unfinished"></translation>
+        <translation>WebUI: Nepotrivire între antetul Origin și originea țintă! IP sursă: „%1". Antet Origin: „%2". Origine țintă: „%3"</translation>
     </message>
     <message>
         <location filename="../webui/webapplication.cpp" line="905"/>
         <source>WebUI: Referer header &amp; Target origin mismatch! Source IP: &apos;%1&apos;. Referer header: &apos;%2&apos;. Target origin: &apos;%3&apos;</source>
-        <translation type="unfinished"></translation>
+        <translation>WebUI: Nepotrivire între antetul Referer și originea țintă! IP sursă: „%1". Antet Referer: „%2". Origine țintă: „%3"</translation>
     </message>
     <message>
         <location filename="../webui/webapplication.cpp" line="924"/>
         <source>WebUI: Invalid Host header, port mismatch. Request source IP: &apos;%1&apos;. Server port: &apos;%2&apos;. Received Host header: &apos;%3&apos;</source>
-        <translation type="unfinished"></translation>
+        <translation>WebUI: Antet Host nevalid, nepotrivire de port. IP sursă cerere: „%1". Port servitor: „%2". Antet Host primit: „%3"</translation>
     </message>
     <message>
         <location filename="../webui/webapplication.cpp" line="945"/>
         <source>WebUI: Invalid Host header. Request source IP: &apos;%1&apos;. Received Host header: &apos;%2&apos;</source>
-        <translation type="unfinished"></translation>
+        <translation>WebUI: Antet Host nevalid. IP sursă cerere: „%1". Antet Host primit: „%2"</translation>
     </message>
 </context>
 <context>
@@ -12977,27 +12997,27 @@ Alegeți o denumire diferită și încercați iar.</translation>
     <message>
         <location filename="../webui/webui.cpp" line="69"/>
         <source>Credentials are not set</source>
-        <translation type="unfinished"></translation>
+        <translation>Credențialele nu sunt setate</translation>
     </message>
     <message>
         <location filename="../webui/webui.cpp" line="120"/>
         <source>WebUI: HTTPS setup successful</source>
-        <translation type="unfinished"></translation>
+        <translation>WebUI: Configurare HTTPS reușită</translation>
     </message>
     <message>
         <location filename="../webui/webui.cpp" line="122"/>
         <source>WebUI: HTTPS setup failed, fallback to HTTP</source>
-        <translation type="unfinished"></translation>
+        <translation>WebUI: Configurarea HTTPS a eșuat, se revine la HTTP</translation>
     </message>
     <message>
         <location filename="../webui/webui.cpp" line="134"/>
         <source>WebUI: Now listening on IP: %1, port: %2</source>
-        <translation type="unfinished"></translation>
+        <translation>WebUI: Acum ascultă pe IP: %1, port: %2</translation>
     </message>
     <message>
         <location filename="../webui/webui.cpp" line="138"/>
         <source>Unable to bind to IP: %1, port: %2. Reason: %3</source>
-        <translation type="unfinished"></translation>
+        <translation>Nu se poate lega la IP: %1, port: %2. Motiv: %3</translation>
     </message>
 </context>
 <context>
